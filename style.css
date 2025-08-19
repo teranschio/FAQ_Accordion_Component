@@ -1,0 +1,79 @@
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&display=swap");
+
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  font-family: "Work Sans", sans-serif;
+}
+
+body {
+  background-image: url("./assets/images/background-pattern-mobile.svg");
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  background-color: hsl(275, 100%, 97%);
+  background-size: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.main-container {
+  margin: 10px auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+  color: hsl(292, 42%, 14%);
+  font-weight: 700;
+}
+
+.question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: hsl(292, 42%, 14%);
+}
+
+.answer p {
+  font-size: 0.9rem;
+  font-weight: 400;
+  opacity: 0.7;
+  color: hsl(292, 16%, 49%);
+}
+
+.break,
+.answer {
+  display: none;
+}
+
+.question:hover {
+  cursor: pointer;
+  color: #ad28eb;
+}
+
+@media (min-width: 576px) {
+  body {
+    background-image: url("./assets/images/background-pattern-desktop.svg");
+  }
+
+  .main-container {
+    width: 600px;
+  }
+}
